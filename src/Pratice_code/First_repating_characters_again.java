@@ -17,6 +17,7 @@ public class First_repating_characters_again {
             char c = sentence.charAt(i);
             frequency[c]++;
         }
+
         for (int i = 0; i <sentence.length() ; i++) {
             char c = sentence.charAt(i);
              if (frequency[c] > 1) return c;
